@@ -923,6 +923,7 @@ A curated list of awesome tools, skills, plugins, integrations, extensions, fram
 - [**claude-code-mcpinstall**](https://github.com/undeadpickle/claude-code-mcpinstall) - (234 ⭐) - Easy guide to installing Claude Code MCPs globally on your machine.
 - [**claude-code-system-prompt**](https://github.com/matthew-lim-matthew-lim/claude-code-system-prompt) - (154 ⭐) - Claude Code's system prompt.
 - [**claudecode-best-practices**](https://github.com/rosmur/claudecode-best-practices) - (86 ⭐) - A collection of best practices and procedures for using Claude Code.
+- [**claude-code-token-costs**](https://github.com/AlexEnabled/claude-code-token-costs) - (0 ⭐) - Measured studies of what Claude Code actually costs: 34,434 real requests analysed from local transcripts, and fifteen CLI configurations compared one change at a time, with the raw CSVs and a 20-line script to run on your own data.
 
 ---
 
